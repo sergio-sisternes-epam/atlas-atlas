@@ -48,13 +48,13 @@ The JSON result is printed and uploaded as the `atlas-compile-json` artifact.
 
 Atlas v0.15.0 compiles this store with no critical findings and no warnings.
 Critical findings and non-empty staging remain blocking.
+Any new warning, changed warning identifier, or warning on another page must be
+reviewed and explicitly dispositioned rather than silently added to this baseline.
 
 ## CI credential
 
-The workflow downloads the CLI at the exact v0.15.0 commit from the private
-`sergio-sisternes-epam/atlas` repository. Configure the repository Actions
-secret `ATLAS_CLI_TOKEN` with read-only contents access to that repository.
-The token is used only for CLI acquisition.
+The workflow downloads the CLI anonymously at the exact v0.15.0 commit from the
+public `sergio-sisternes-epam/atlas` repository.
 
 ## License
 
