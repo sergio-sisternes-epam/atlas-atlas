@@ -16,7 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       ATLAS_ROOT: .
-      ATLAS_REF: 9c09edcfd88afbad674d877e4f3b038c8c55c33c # v0.8.13
+      ATLAS_REF: 080081875dc3a977d2dfc8d4bb829314132268c0 # v0.15.0
       ATLAS_REPO: sergio-sisternes-epam/atlas
     steps:
       - name: Checkout mount
